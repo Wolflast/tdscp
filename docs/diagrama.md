@@ -1,6 +1,5 @@
 # Diagrama de clases del dominio
  
-Basado en el paquete `umu.tds.modelo` del repositorio (estado actual del código).
  
 ```mermaid
 classDiagram
