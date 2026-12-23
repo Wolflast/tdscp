@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
 direction TB
 
@@ -421,6 +422,6 @@ ServicioVisualizacion ..> GraficaCircular
 ServicioVisualizacion ..> CalendarioGastos
 
 %% Relaciones CLI
-
+```
 AplicacionCLI --> ControladorCLI
 ControladorCLI --> ServicioGastos
