@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="371.0" prefWidth="600.0" spacing="10.0" style="-fx-padding: 15;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="umu.tds.vista.GestionAlertas">
+   <children>
+      <Label text="Alertas Actuales:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <TableView prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="tipoAColumn" prefWidth="109.0" text="Tipo" />
+          <TableColumn fx:id="cantidadAColumn" minWidth="0.0" prefWidth="155.0" text="Cantidad" />
+            <TableColumn fx:id="categoriaAColumn" prefWidth="180.0" text="Categoria" />
+            <TableColumn fx:id="estadoAColumn" prefWidth="123.0" text="Estado" />
+        </columns>
+      </TableView>
+      <Button fx:id="eliminarAlertaButton" mnemonicParsing="false" onAction="#eliminarAlerta" text="Eliminar Alerta" />
+      <Label text="Nueva Alerta:">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <HBox prefHeight="30.0" prefWidth="570.0" spacing="10.0">
+         <children>
+            <ComboBox fx:id="TipoAComboBox" prefWidth="150.0" promptText="Tipo" />
+            <TextField fx:id="cantidadATextField" focusTraversable="false" promptText="Cantidad" />
+            <ComboBox prefWidth="150.0" promptText="Categoria" />
+            <Button fx:id="crearAlertaButton" alignment="CENTER" mnemonicParsing="false" onAction="#crearAlerta" prefHeight="25.0" prefWidth="58.0" text="Crear" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
